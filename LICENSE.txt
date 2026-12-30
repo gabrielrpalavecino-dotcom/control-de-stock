@@ -1,0 +1,7 @@
+Control de Stock — © Krusty Web App Division Madrid 2026
+Todos los derechos reservados.
+
+Se permite usar la aplicación. Queda prohibido copiar, modificar,
+desofuscar, redistribuir o vender el código sin autorización escrita.
+Los datos cargados pertenecen al usuario y se guardan en su propio
+Google Drive o en su dispositivo; el autor no accede a ellos.
